@@ -1,4 +1,4 @@
-package co.edu.ufps.catalogo;
+package co.edu.ufps.medicos;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -19,7 +19,7 @@ public class Medico {
     @NotBlank
     private String nombre;
 
-    @NotNull
+    @NotBlank
     private String especialidad;
 
     @NotNull
